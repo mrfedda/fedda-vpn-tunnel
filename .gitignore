@@ -1,0 +1,4 @@
+/etc/bluefddavpn/users.csv
+/etc/bluefddavpn/cloudflare.conf
+/etc/xray/server.key
+/etc/xray/server.crt
